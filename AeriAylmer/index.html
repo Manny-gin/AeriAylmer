@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeriAylmer</title>
+    <link rel="stylesheet" href="./Styles/site.css">
+    <link rel="stylesheet" href="./Styles/homeStyle.css">
+    <link rel="icon" href="./Images/Favicon.png">
+</head>
+
+<body>
+    <header>
+        <!--Add industry standard cheveron down to each link-->
+        <nav id="topHeader">
+            <a href="./index.html" class="noMobileDisplay" class="topRow"><img id="logo"
+                    src="./Images/LogoLowResNoBackground.png"></a>
+            <a href="./index.html" class="topRow"><img id="smallLogo" src="./Images/Favicon.png"></a>
+            <a class="noMobileDisplay">Location </a> <!--DropDown userInput or/and selector-->
+            <a id="search">Search</a> <!--JavaScript?-->
+            <span class="shopLang" id="head1">
+                <input type="checkbox" id="hamburger-lang">
+                <label for="hamburger-lang" class="hamburger-label1">
+                    Lang
+                </label>
+                <aside class="sidebar1">
+                    <nav>
+                        <a href="">Eng</a>
+                        <a href="">Fr</a>
+                    </nav>
+                </aside>
+            </span>
+            <a href="./account.html" class="topRow" id="head2">Account</a> <!--Dont do-->
+            <a href="./orders.html" class="noMobileDisplay">Orders</a> <!--Dont do-->
+            <a href="./cart.html" class="topRow" id="head3">Cart</a>
+        </nav>
+        <nav id="bottomHeader">
+            <span class="shopMenu">
+                <input type="checkbox" id="hamburger-menu">
+                <label for="hamburger-menu" class="hamburger-label">
+                    ☰ Shop
+                </label>
+                <aside class="sidebar">
+                    <nav> <!-- Make them activate dedicated filter-->
+                        <a href="./market.html">Aircrafts</a>
+                        <a href="./market.html">Helicopters</a>
+                        <a href="./market.html">Parts</a>
+                        <a href="./market.html">Real Estate</a>
+                        <a href="./market.html">Equipment</a>
+                        <a href="./market.html">Accessories</a>
+                        <a href="./market.html">Simulation Gear</a>
+                    </nav>
+                </aside>
+            </span>
+
+            <a href="./storeLocations.html">Store Locations</a>
+            <a href="./market.html" class="noMobileDisplay">Discounts</a> <!--Dont do yet-->
+            <a href="./market.html" class="noMobileDisplay">Market</a> <!--Dont do yet-->
+            <a href="./financing.html" class="noMobileDisplay">Financing</a> <!--Dont do yet-->
+            <a href="./services.html">Services</a> <!--Dont do yet-->
+            <a href="./aboutUs.html" class="noMobileDisplay">About Us</a>
+        </nav>
+    </header>
+    <main>
+        <!--View ScreenShot for future development-->
+        <div><img id="static-image" src="./Images/cloudy-sky-from-above.jpg"></div>
+        <span id="mainTop">
+            <div class="textBox">
+                <img id="textImage"
+                    src="./Images/saab-jas-39-gripen-fighter-aircraft-taxi-out-for-start-during-the-nato-exercise-loyal-arrow.webp">
+                <p>AeriAylmer provides a single location to buy, sell and maintain aircraft. Located in Aylmer,
+                    Gatineau,
+                    just
+                    10 minutes from Ottawa. Since 2012, we have supported the Canadian
+                    Armed Forces with our aircraft maintenance facilities. Recently we have expanded our services to
+                    offer clients the ability to buy and sell their aircraft with fellow enthusiasts. From aircraft,
+                    helicopters, equipment, parts to accessories,
+                    jackets,
+                    simulation rigs, and souvenirs for the enthusiasts, we have it. Our goal is to do give customers a
+                    single
+                    place where they can manage, maintain, track and buy everything that you will love.</p>
+            </div>
+            <div class="textBox">
+                <h3>What We Do</h3>
+                <p>Here at AeriAylmer, we offer a large amount of <a href="./services.html">services</a> and a open <a href="./market.html">market</a> to buy all the planes or equiment you need. The <a href="./aboutUs.html#staffBox">staff</a> at AeriAylmer are determined to give all clients the best support and service. Our clients have relied on us for maintenance, inspections and delivery. Just see what our <a href="#testimonialBox">customers</a> have to say! If you have any questions for us or our services, you can fill out our <a href="./aboutUs.html#contactUs">inquiry form!</a> Or, you can send us an email at <a href="#">aeriaylmer@aeri.ca</a> We also work with military suppliers like <a href="https://www.leonardo.com/en/suppliers" target="_blank">Leonardo</a> to bring militarized aircrafts for specialized customers.</p>
+                <p>Domain name: aeriaylmer.ca | Email: aeriaylmer@aeri.ca</p>
+            </div>
+        </span>
+
+        <div id="testimonialBox">
+            <h2>Customer Reviews</h2>
+            <div>
+                <video controls poster="">
+                    <source src="./media/movie.mp4">
+                    <source src="./media/movie.webmsd.webm">
+                    <source src="./media/movie.oggtheora.ogv">
+                    <p>mp4 video is 2.25 megabytes. webm video is 5.28 megabytes. ogv video is 4.12 megabytes.</p>
+                </video>
+
+                <section class="customerBox" id="customer1">
+                    <h4>Matthew Collins</h4>
+                    <p>I purchased several aircraft accessories through AeriAylmer and was impressed by the quality
+                        and
+                        customer service. The ordering process was straightforward and efficient.</p>
+                </section>
+                <section class="customerBox" id="customer2">
+                    <h4>Ryan Mitchell</h4>
+                    <p>The website is easy to navigate and offers a great selection of aviation products. I found
+                        exactly what I needed for my flight simulator setup.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div id="toTheTop"><a>Back to the top</a></div>
+        <div id="lists">
+            <ul id="list1">
+                <h3>Aircrafts</h3>
+                <li><a class="listedItem">Demilitarized aircrafts</a></li>
+                <li><a class="listedItem">Militarized aircrafts</a></li>
+                <li><a class="listedItem">Civilian aircrafts</a></li>
+                <li><a class="listedItem">Passenger aircrafts</a></li>
+                <li><a class="listedItem">helicopters</a></li>
+            </ul>
+            <ul id="list2">
+                <h3>Accessories</h3> <!--Placeholder names-->
+                <li><a class="listedItem">XXXXXXXXXX</a></li>
+                <li><a class="listedItem">XXXXXXXXXX</a></li>
+                <li><a class="listedItem">XXXXXXXXXX</a></li>
+                <li><a class="listedItem">XXXXXXXXXX</a></li>
+            </ul>
+            <ul id="list3">
+                <h3>Contact Us</h3>
+                <li><a class="listedItem">XXXXXXXXXX</a></li>
+                <li><a class="listedItem">XXXXXXXXXX</a></li>
+                <li><a class="listedItem">XXXXXXXXXX</a></li>
+                <li><a class="listedItem">XXXXXXXXXX</a></li>
+            </ul>
+            <ul>
+                <h2>Pages</h2>
+                <li><a href="./category.html">Shop</a></li>
+                <li><a href="./storeLocations.html">Store Locations</a></li>
+                <li><a href="./cart.html">Cart</a></li>
+               <li><a href="./market.html">Market</a></li>
+                <li><a href="./account.html">Account (not done)</a></li>
+                <li><a href="./orders.html">Orders (not done)</a></li>
+                <li><a href="./discounts.html">Discounts</a></li>
+                <li><a href="./financing.html">Financing (not done)</a></li>
+                <li><a href="./services.html">Services</a></li>
+            </ul>
+
+        </div>
+        <div>
+            <p><a
+                    href="https://www.gettyimages.ca/detail/news-photo/saab-jas-39-gripen-fighter-aircraft-taxi-out-for-start-news-photo/88392900">Saab
+                    Jas-39 image taken by Patrick Tragardh for AFP</a></p>
+            <p><a href="https://www.shopify.com/stock-photos/photos/cloudy-sky-from-above?c=sky">Picture of clouds found
+                    on Shopify</a></p>
+            <p><a href="./media/movie.mp4">Movie</a> made by Emmanuel.G for the testimonials</p>
+        </div>
+        <div>
+            <address>
+                <br>325, boul. de la Cité-des-Jeunes
+                <br>Gatineau, QC
+                <br>Canada
+                <br>J8Y 6T3
+                <br><br><a class="infoFooter" href="tel:(XXX)-XXX-XXXX">(XXX)-XXX-XXXX</a>
+                <br>
+                <a class="infoFooter" href="mailto: aeriaylmer@comp.ca">aeriaylmer@comp.ca</a>
+            </address>
+            <small>Copyright &copy; 2026, AeriAylmer.</small>
+        </div>
+    </footer>
+</body>
+
+</html>
